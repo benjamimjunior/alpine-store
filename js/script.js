@@ -122,6 +122,8 @@ const HERO = [
       updCtr(); startAuto();
     }
 
+    // #2 Comment ADDED just to test git history (LOG)
+
     function goSlide(n) {
       document.querySelectorAll('.hSlide')[hIdx].classList.remove('active');
       document.querySelectorAll('.dot')[hIdx].classList.remove('active');
